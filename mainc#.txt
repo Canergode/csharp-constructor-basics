@@ -1,0 +1,46 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConstructorBasics
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // Create object using parameterized constructor
+            CustomerManager manager = new CustomerManager(20);
+            manager.List();
+
+            Console.ReadLine();
+        }
+    }
+
+    class CustomerManager
+    {
+        // Private field with default value
+        private int _count = 10;
+        public CustomerManager(int count)
+        {
+            _count = count;
+        }
+
+        // Default constructor - uses default value
+        public CustomerManager()
+        {
+            
+        }
+        public void List()
+        {
+            Console.WriteLine("Listed {0} items",_count);
+        }
+        public void Add()
+        {
+            Console.WriteLine("Added.");
+        }
+    }
+
+}
